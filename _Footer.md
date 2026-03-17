@@ -1,1 +1,1 @@
-Lorem Impus
+In general, you need to understand that this map was created purely on free time and enthusiasm.
